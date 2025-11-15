@@ -1,0 +1,43 @@
+name: urban_go
+description: A demo Urban Go app (UI + map + location).
+
+# version settings (keep default or change)
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # keep the defaults already present in your project
+  cupertino_icons: ^1.0.8
+  flutter_lints: ^5.0.0
+
+  # map + geolocation
+  flutter_map: ^7.0.0
+  latlong2: ^0.9.1
+  geolocator: ^13.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  assets:
+    - assets/maps/taxi/taxi_detail.png
+    - assets/maps/taxi/taxi_start.png
+    - assets/maps/taxi/taxi_station.png
+    - assets/maps/taxi/taxi_track.png
+    - assets/maps/taxi/taxi_end.png
+    - assets/maps/bus/bus_detail.png
+    - assets/maps/bus/bus_start.png
+    - assets/maps/bus/bus_station.png
+    - assets/maps/bus/bus_track.png
+    - assets/maps/bus/bus_end.png
+    - assets/maps/train/train_detail.png
+    - assets/maps/train/train_start.png
+    - assets/maps/train/train_station.png
+    - assets/maps/train/train_track.png
+    - assets/maps/train/train_end.png
